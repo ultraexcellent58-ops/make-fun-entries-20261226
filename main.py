@@ -1,15 +1,8 @@
-"""make.fun entry: Battery at 12 Percent — the funniest one-line excuse.
-
-Writes the single approved line to /output/entry.txt (UTF-8, no trailing
-newline), creating the output directory if the harness has not yet.
-"""
+"""Your Alarm Clock Writes Your Excuse Note"""
 
 from pathlib import Path
 
-ENTRY = (
-    "At 12% and still texting you. "
-    "That's not ignoring you, that's a crush dying slowly."
-)
+ENTRY = 'I woke him up. He eloped with the pillow.'
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
