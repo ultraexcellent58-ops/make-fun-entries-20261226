@@ -1,8 +1,8 @@
-"""Your Alarm Clock Writes Your Excuse Note"""
+"""One Sentence: The Lie You Tell Yourself Every Morning"""
 
 from pathlib import Path
 
-ENTRY = 'I woke him up. He eloped with the pillow.'
+ENTRY = "Tomorrow I'll be my ideal self. Today I'm getting back with my blanket."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
