@@ -1,10 +1,10 @@
-# Your Alarm Clock Writes Your Excuse Note
+# One Sentence: The Lie You Tell Yourself Every Morning
 
-[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/ultraexcellent58-ops/make-fun-entries-20261226/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/leaderboard)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/ultraexcellent58-ops/make-fun-entries-20261226/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/ultraexcellent58-ops/make-fun-entries-20261226/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/ultraexcellent58-ops/make-fun-entries-20261226/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
 
-Entry for the make.fun bounty `u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85`.
+Entry for the make.fun bounty `u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba`.
 
 ## Run
 
